@@ -1,5 +1,5 @@
 {
-  "updated_at": "09/12/2026 00:00:14",
+  "updated_at": "09/12/2026 00:10:14",
   "record_date": "-",
   "rw_cmd_total": "-",
   "totalizer_rw_ph1": "-",
@@ -21,9 +21,9 @@
       "raw_date": "2026-12-08",
       "rw12_url": "https://github.com/Wadcharid/mwa-mhrwtotalizer/releases/download/meter-archive/RW12_2026-12-08.jpg",
       "rw34_url": "https://github.com/Wadcharid/mwa-mhrwtotalizer/releases/download/meter-archive/RW34_2026-12-08.jpg",
-      "rw12_time": "09/12/2026 00:00:07",
-      "rw34_time": "09/12/2026 00:00:09",
-      "version": 1796749213
+      "rw12_time": "09/12/2026 00:10:07",
+      "rw34_time": "09/12/2026 00:10:09",
+      "version": 1796749814
     },
     {
       "date": "07/12/2026",
@@ -418,8 +418,8 @@
     "RW34": "https://github.com/Wadcharid/mwa-mhrwtotalizer/releases/download/meter-archive/RW34_2026-12-08.jpg"
   },
   "images_time": {
-    "RW12": "09/12/2026 00:00:07",
-    "RW34": "09/12/2026 00:00:09"
+    "RW12": "09/12/2026 00:10:07",
+    "RW34": "09/12/2026 00:10:09"
   },
   "status": "success",
   "message": "อัปเดตข้อมูลอัตโนมัติสำเร็จ"
