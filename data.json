@@ -1,5 +1,5 @@
 {
-  "updated_at": "14/12/2026 00:30:07",
+  "updated_at": "15/12/2026 00:00:17",
   "record_date": "13/12/2026",
   "rw_cmd_total": "1,563,000",
   "totalizer_rw_ph1": "3719060",
@@ -137,6 +137,15 @@
   "history_retention_days": 60,
   "release_tag": "meter-archive",
   "image_history": [
+    {
+      "date": "14/12/2026",
+      "raw_date": "2026-12-14",
+      "rw12_url": "https://github.com/Wadcharid/mwa-mhrwtotalizer/releases/download/meter-archive/RW12_2026-12-14.jpg",
+      "rw34_url": "https://github.com/Wadcharid/mwa-mhrwtotalizer/releases/download/meter-archive/RW34_2026-12-14.jpg",
+      "rw12_time": "15/12/2026 00:00:08",
+      "rw34_time": "15/12/2026 00:00:11",
+      "version": 1797267615
+    },
     {
       "date": "13/12/2026",
       "raw_date": "2026-12-13",
@@ -580,12 +589,12 @@
     }
   ],
   "images": {
-    "RW12": "https://github.com/Wadcharid/mwa-mhrwtotalizer/releases/download/meter-archive/RW12_2026-12-13.jpg",
-    "RW34": "https://github.com/Wadcharid/mwa-mhrwtotalizer/releases/download/meter-archive/RW34_2026-12-13.jpg"
+    "RW12": "https://github.com/Wadcharid/mwa-mhrwtotalizer/releases/download/meter-archive/RW12_2026-12-14.jpg",
+    "RW34": "https://github.com/Wadcharid/mwa-mhrwtotalizer/releases/download/meter-archive/RW34_2026-12-14.jpg"
   },
   "images_time": {
-    "RW12": "14/12/2026 00:10:07",
-    "RW34": "14/12/2026 00:10:09"
+    "RW12": "15/12/2026 00:00:08",
+    "RW34": "15/12/2026 00:00:11"
   },
   "status": "success",
   "message": "อัปเดตข้อมูลอัตโนมัติสำเร็จ"
