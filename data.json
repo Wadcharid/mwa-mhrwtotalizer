@@ -1,40 +1,16 @@
 {
-  "updated_at": "15/12/2026 00:00:17",
-  "record_date": "13/12/2026",
-  "rw_cmd_total": "1,563,000",
-  "totalizer_rw_ph1": "3719060",
-  "totalizer_rw_ph2": "3720980",
-  "totalizer_rw_ph3": "4020520",
-  "totalizer_rw_ph4": "3469940",
-  "volume_rw_ph1": "387,000",
-  "volume_rw_ph2": "379,000",
+  "updated_at": "15/12/2026 00:10:17",
+  "record_date": "14/12/2026",
+  "rw_cmd_total": "1,535,000",
+  "totalizer_rw_ph1": "3722770",
+  "totalizer_rw_ph2": "3724630",
+  "totalizer_rw_ph3": "4024710",
+  "totalizer_rw_ph4": "3473740",
+  "volume_rw_ph1": "371,000",
+  "volume_rw_ph2": "365,000",
   "volume_rw_ph3": "419,000",
-  "volume_rw_ph4": "378,000",
+  "volume_rw_ph4": "380,000",
   "history_5days": [
-    {
-      "date": "09/12/2026",
-      "raw_date": "2026-12-09",
-      "meter_ph1": "3704874",
-      "vol_ph1": "387,400",
-      "meter_ph2": "3706765",
-      "vol_ph2": "388,500",
-      "meter_ph3": "4003879",
-      "vol_ph3": "405,900",
-      "meter_ph4": "3454764",
-      "vol_ph4": "362,400",
-      "total_volume": "1,544,200",
-      "raw_values": {
-        "m1": 3704874.0,
-        "m2": 3706765.0,
-        "m3": 4003879.0,
-        "m4": 3454764.0,
-        "v1": 387400.0,
-        "v2": 388500.0,
-        "v3": 405900.0,
-        "v4": 362400.0,
-        "total": 1544200.0
-      }
-    },
     {
       "date": "10/12/2026",
       "raw_date": "2026-12-10",
@@ -130,6 +106,30 @@
         "v4": 378000.0,
         "total": 1563000.0
       }
+    },
+    {
+      "date": "14/12/2026",
+      "raw_date": "2026-12-14",
+      "meter_ph1": "3722770",
+      "vol_ph1": "371,000",
+      "meter_ph2": "3724630",
+      "vol_ph2": "365,000",
+      "meter_ph3": "4024710",
+      "vol_ph3": "419,000",
+      "meter_ph4": "3473740",
+      "vol_ph4": "380,000",
+      "total_volume": "1,535,000",
+      "raw_values": {
+        "m1": 3722770.0,
+        "m2": 3724630.0,
+        "m3": 4024710.0,
+        "m4": 3473740.0,
+        "v1": 371000.0,
+        "v2": 365000.0,
+        "v3": 419000.0,
+        "v4": 380000.0,
+        "total": 1535000.0
+      }
     }
   ],
   "archive_count": 300,
@@ -142,9 +142,9 @@
       "raw_date": "2026-12-14",
       "rw12_url": "https://github.com/Wadcharid/mwa-mhrwtotalizer/releases/download/meter-archive/RW12_2026-12-14.jpg",
       "rw34_url": "https://github.com/Wadcharid/mwa-mhrwtotalizer/releases/download/meter-archive/RW34_2026-12-14.jpg",
-      "rw12_time": "15/12/2026 00:00:08",
-      "rw34_time": "15/12/2026 00:00:11",
-      "version": 1797267615
+      "rw12_time": "15/12/2026 00:10:08",
+      "rw34_time": "15/12/2026 00:10:10",
+      "version": 1797268215
     },
     {
       "date": "13/12/2026",
@@ -593,8 +593,8 @@
     "RW34": "https://github.com/Wadcharid/mwa-mhrwtotalizer/releases/download/meter-archive/RW34_2026-12-14.jpg"
   },
   "images_time": {
-    "RW12": "15/12/2026 00:00:08",
-    "RW34": "15/12/2026 00:00:11"
+    "RW12": "15/12/2026 00:10:08",
+    "RW34": "15/12/2026 00:10:10"
   },
   "status": "success",
   "message": "อัปเดตข้อมูลอัตโนมัติสำเร็จ"
