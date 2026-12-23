@@ -1,15 +1,15 @@
 {
-  "updated_at": "24/12/2026 00:00:17",
+  "updated_at": "24/12/2026 00:10:16",
   "record_date": "23/12/2026",
-  "rw_cmd_total": "558,000",
+  "rw_cmd_total": "1,292,000",
   "totalizer_rw_ph1": "3751680",
   "totalizer_rw_ph2": "3759080",
-  "totalizer_rw_ph3": "0",
-  "totalizer_rw_ph4": "0",
+  "totalizer_rw_ph3": "4060780",
+  "totalizer_rw_ph4": "3507550",
   "volume_rw_ph1": "180,000",
   "volume_rw_ph2": "378,000",
-  "volume_rw_ph3": "0",
-  "volume_rw_ph4": "0",
+  "volume_rw_ph3": "375,000",
+  "volume_rw_ph4": "359,000",
   "history_5days": [
     {
       "date": "19/12/2026",
@@ -114,21 +114,21 @@
       "vol_ph1": "180,000",
       "meter_ph2": "3759080",
       "vol_ph2": "378,000",
-      "meter_ph3": "0",
-      "vol_ph3": "0",
-      "meter_ph4": "0",
-      "vol_ph4": "0",
-      "total_volume": "558,000",
+      "meter_ph3": "4060780",
+      "vol_ph3": "375,000",
+      "meter_ph4": "3507550",
+      "vol_ph4": "359,000",
+      "total_volume": "1,292,000",
       "raw_values": {
         "m1": 3751680.0,
         "m2": 3759080.0,
-        "m3": 0.0,
-        "m4": 0.0,
+        "m3": 4060780.0,
+        "m4": 3507550.0,
         "v1": 180000.0,
         "v2": 378000.0,
-        "v3": 0,
-        "v4": 0,
-        "total": 558000.0
+        "v3": 375000.0,
+        "v4": 359000.0,
+        "total": 1292000.0
       }
     }
   ],
@@ -142,9 +142,9 @@
       "raw_date": "2026-12-23",
       "rw12_url": "https://github.com/Wadcharid/mwa-mhrwtotalizer/releases/download/meter-archive/RW12_2026-12-23.jpg",
       "rw34_url": "https://github.com/Wadcharid/mwa-mhrwtotalizer/releases/download/meter-archive/RW34_2026-12-23.jpg",
-      "rw12_time": "24/12/2026 00:00:08",
-      "rw34_time": "24/12/2026 00:00:10",
-      "version": 1798045216
+      "rw12_time": "24/12/2026 00:10:07",
+      "rw34_time": "24/12/2026 00:10:09",
+      "version": 1798045815
     },
     {
       "date": "22/12/2026",
@@ -674,8 +674,8 @@
     "RW34": "https://github.com/Wadcharid/mwa-mhrwtotalizer/releases/download/meter-archive/RW34_2026-12-23.jpg"
   },
   "images_time": {
-    "RW12": "24/12/2026 00:00:08",
-    "RW34": "24/12/2026 00:00:10"
+    "RW12": "24/12/2026 00:10:07",
+    "RW34": "24/12/2026 00:10:09"
   },
   "status": "success",
   "message": "อัปเดตข้อมูลอัตโนมัติสำเร็จ"
