@@ -1,40 +1,16 @@
 {
-  "updated_at": "26/12/2026 00:30:08",
-  "record_date": "25/12/2026",
-  "rw_cmd_total": "1,292,000",
-  "totalizer_rw_ph1": "3755790",
-  "totalizer_rw_ph2": "3766420",
-  "totalizer_rw_ph3": "4068730",
-  "totalizer_rw_ph4": "3514480",
-  "volume_rw_ph1": "213,000",
-  "volume_rw_ph2": "363,000",
-  "volume_rw_ph3": "368,000",
-  "volume_rw_ph4": "348,000",
+  "updated_at": "27/12/2026 00:00:20",
+  "record_date": "26/12/2026",
+  "rw_cmd_total": "1,342,000",
+  "totalizer_rw_ph1": "3757910",
+  "totalizer_rw_ph2": "3770140",
+  "totalizer_rw_ph3": "4072860",
+  "totalizer_rw_ph4": "3517930",
+  "volume_rw_ph1": "212,000",
+  "volume_rw_ph2": "372,000",
+  "volume_rw_ph3": "413,000",
+  "volume_rw_ph4": "345,000",
   "history_5days": [
-    {
-      "date": "21/12/2026",
-      "raw_date": "2026-12-21",
-      "meter_ph1": "3747780",
-      "vol_ph1": "272,000",
-      "meter_ph2": "3751070",
-      "vol_ph2": "440,000",
-      "meter_ph3": "4053280",
-      "vol_ph3": "430,000",
-      "meter_ph4": "3500320",
-      "vol_ph4": "380,000",
-      "total_volume": "1,522,000",
-      "raw_values": {
-        "m1": 3747780.0,
-        "m2": 3751070.0,
-        "m3": 4053280.0,
-        "m4": 3500320.0,
-        "v1": 272000.0,
-        "v2": 440000.0,
-        "v3": 430000.0,
-        "v4": 380000.0,
-        "total": 1522000.0
-      }
-    },
     {
       "date": "22/12/2026",
       "raw_date": "2026-12-22",
@@ -130,6 +106,30 @@
         "v4": 348000.0,
         "total": 1292000.0
       }
+    },
+    {
+      "date": "26/12/2026",
+      "raw_date": "2026-12-26",
+      "meter_ph1": "3757910",
+      "vol_ph1": "212,000",
+      "meter_ph2": "3770140",
+      "vol_ph2": "372,000",
+      "meter_ph3": "4072860",
+      "vol_ph3": "413,000",
+      "meter_ph4": "3517930",
+      "vol_ph4": "345,000",
+      "total_volume": "1,342,000",
+      "raw_values": {
+        "m1": 3757910.0,
+        "m2": 3770140.0,
+        "m3": 4072860.0,
+        "m4": 3517930.0,
+        "v1": 212000.0,
+        "v2": 372000.0,
+        "v3": 413000.0,
+        "v4": 345000.0,
+        "total": 1342000.0
+      }
     }
   ],
   "archive_count": 300,
@@ -137,6 +137,15 @@
   "history_retention_days": 60,
   "release_tag": "meter-archive",
   "image_history": [
+    {
+      "date": "26/12/2026",
+      "raw_date": "2026-12-26",
+      "rw12_url": "https://github.com/Wadcharid/mwa-mhrwtotalizer/releases/download/meter-archive/RW12_2026-12-26.jpg",
+      "rw34_url": "https://github.com/Wadcharid/mwa-mhrwtotalizer/releases/download/meter-archive/RW34_2026-12-26.jpg",
+      "rw12_time": "27/12/2026 00:00:09",
+      "rw34_time": "27/12/2026 00:00:11",
+      "version": 1798304416
+    },
     {
       "date": "25/12/2026",
       "raw_date": "2026-12-25",
@@ -658,24 +667,15 @@
       "rw12_time": "28/10/2026 00:00:07",
       "rw34_time": "28/10/2026 00:00:09",
       "version": 1795495880
-    },
-    {
-      "date": "26/10/2026",
-      "raw_date": "2026-10-26",
-      "rw12_url": "https://github.com/Wadcharid/mwa-mhrwtotalizer/releases/download/meter-archive/RW12_2026-10-26.jpg",
-      "rw34_url": "https://github.com/Wadcharid/mwa-mhrwtotalizer/releases/download/meter-archive/RW34_2026-10-26.jpg",
-      "rw12_time": "27/10/2026 00:00:06",
-      "rw34_time": "27/10/2026 00:00:08",
-      "version": 1795495880
     }
   ],
   "images": {
-    "RW12": "https://github.com/Wadcharid/mwa-mhrwtotalizer/releases/download/meter-archive/RW12_2026-12-25.jpg",
-    "RW34": "https://github.com/Wadcharid/mwa-mhrwtotalizer/releases/download/meter-archive/RW34_2026-12-25.jpg"
+    "RW12": "https://github.com/Wadcharid/mwa-mhrwtotalizer/releases/download/meter-archive/RW12_2026-12-26.jpg",
+    "RW34": "https://github.com/Wadcharid/mwa-mhrwtotalizer/releases/download/meter-archive/RW34_2026-12-26.jpg"
   },
   "images_time": {
-    "RW12": "26/12/2026 00:10:06",
-    "RW34": "26/12/2026 00:10:08"
+    "RW12": "27/12/2026 00:00:09",
+    "RW34": "27/12/2026 00:00:11"
   },
   "status": "success",
   "message": "อัปเดตข้อมูลอัตโนมัติสำเร็จ"
