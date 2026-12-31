@@ -1,5 +1,5 @@
 {
-  "updated_at": "01/01/2027 00:00:18",
+  "updated_at": "01/01/2027 00:10:16",
   "record_date": "30/12/2026",
   "rw_cmd_total": "1,435,000",
   "totalizer_rw_ph1": "3770040",
@@ -142,9 +142,9 @@
       "raw_date": "2026-12-31",
       "rw12_url": "https://github.com/Wadcharid/mwa-mhrwtotalizer/releases/download/meter-archive/RW12_2026-12-31.jpg",
       "rw34_url": "https://github.com/Wadcharid/mwa-mhrwtotalizer/releases/download/meter-archive/RW34_2026-12-31.jpg",
-      "rw12_time": "01/01/2027 00:00:09",
-      "rw34_time": "01/01/2027 00:00:11",
-      "version": 1798736416
+      "rw12_time": "01/01/2027 00:10:07",
+      "rw34_time": "01/01/2027 00:10:09",
+      "version": 1798737014
     },
     {
       "date": "30/12/2026",
@@ -674,8 +674,8 @@
     "RW34": "https://github.com/Wadcharid/mwa-mhrwtotalizer/releases/download/meter-archive/RW34_2026-12-31.jpg"
   },
   "images_time": {
-    "RW12": "01/01/2027 00:00:09",
-    "RW34": "01/01/2027 00:00:11"
+    "RW12": "01/01/2027 00:10:07",
+    "RW34": "01/01/2027 00:10:09"
   },
   "status": "warning",
   "message": "ดึงข้อมูล AquaDAT2 ไม่สำเร็จในรอบนี้ (แสดงข้อมูลล่าสุดเดิม)"
